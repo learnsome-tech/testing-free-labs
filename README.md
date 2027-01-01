@@ -36,7 +36,7 @@ This repository holds the labs of the free lessons of the LearnSome.tech course 
 2. Work in the lab's `starter/` folder.
 3. From the repository root, run `./check <lab>` (for example `./check m01l01-03`), or `./check <lesson>` for all labs of a lesson, or `./check --all`. `./check --list` shows every lab and how it is checked.
 
-`./check` runs your starter the way the site's lab sandbox does: in a scratch copy that is its working directory and `HOME`, with `LANG=C.UTF-8`, `TZ=UTC`, `input.txt` on standard input, 10 seconds and 256 KiB of output per stream. It then compares the output with the site's own rules, so a pass here is a pass on the site.
+`./check` runs your starter the way the site's lab sandbox does: in a scratch copy that is its working directory and `HOME`, with `LANG=C.UTF-8`, `TZ=UTC`, `input.txt` on standard input, 10 seconds and 256 KiB of output per stream. For a graded lab, it then compares the output by the site's own rules. Only a run on LearnSome.tech counts as a pass on the site.
 
 | Check | What `./check` does | Labs |
 | --- | --- | --- |
