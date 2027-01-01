@@ -47,7 +47,7 @@ This repository holds the labs of the free lessons of the LearnSome.tech course 
 
 This is the **free edition**: the labs of the course's free lessons, the ones anyone with a free LearnSome.tech account can watch. Each lab's starter is the code the lesson shows on screen. There are no reference solutions, no Pro lessons' labs or expected outputs, no narration and no quiz or exercise answers.
 
-The labs of the Pro lessons are on [the course page](https://learnsome.tech/courses/testing-course), where LearnSome.tech runs and grades them in its sandbox with a Pro membership. The full labs repository is private and stays private.
+The labs of the Pro lessons are on [the course page](https://learnsome.tech/courses/testing-course), with a Pro membership. Coding labs run on LearnSome.tech, and graded ones check the result against the expected output. The full labs repository is private and stays private.
 
 ## Modules and lessons
 
